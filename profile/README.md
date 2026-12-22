@@ -1,89 +1,126 @@
-<img src="https://i.imgur.com/FkJFX4f.gif" alt="ilustração de um computador" min-width="400px" max-width="400px" width="400px" align="right">
 
-### 💖 Olá! Me chamo 𝙂𝙪𝙞𝙡𝙝𝙚𝙧𝙢𝙚 
-> [!IMPORTANT]
-> Deixei de trabalhar com o projeto Jeth e relacionados em 2024. Desde então, **NÃO** atendo a pedidos de suporte relacionados à [KorrdsTech](https://github.com/KorrdsTech).
+<div align="center">
 
-<h3> 👨🏻‍💻 &nbsp;Sobre Mim </h3>
+# Guilherme Sousa
 
-- ✨ &nbsp; **He/Him, Ele/Dele**
-- 🎓 &nbsp;  Undergraduate in Systems Analysis and Dev. (Distance Learning)
-- 🤖 &nbsp;  Technical degree in Hardware & Robotics
-- 🌺 &nbsp;  Community Lead & Discord Enthusiast
+**Estudante de Informática | Desenvolvedor Web em formação**
 
-### ✍️ Pensamento Fragmentado Aleatório de um Programador
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=merko)
+[![Gmail](https://img.shields.io/badge/Contato-Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:guilhermephotograf@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-guilhermesousa07-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/guilhermesousa07)
 
-<h3> 🛠 &nbsp;Ambiente de Desenvolvimento</h3>
+</div>
 
-- 💻 &nbsp;
-  ![Python](https://img.shields.io/badge/-Python-333333?style=flat&logo=python)
-  ![Java](https://img.shields.io/badge/-Java-333333?style=flat&logo=Java&logoColor=007396)
-  ![C++](https://img.shields.io/badge/-C++-333333?style=flat&logo=C%2B%2B&logoColor=00599C)
+---
 
-- 🌐 &nbsp;
-  ![HTML5](https://img.shields.io/badge/-HTML5-333333?style=flat&logo=HTML5)
-  ![CSS](https://img.shields.io/badge/-CSS-333333?style=flat&logo=CSS3&logoColor=1572B6)
-  ![JavaScript](https://img.shields.io/badge/-JavaScript-333333?style=flat&logo=javascript)
-  ![Node.js](https://img.shields.io/badge/-Node.js-333333?style=flat&logo=node.js)
-- 🛢 &nbsp;
-  ![MySQL](https://img.shields.io/badge/-MySQL-333333?style=flat&logo=mysql)
-  ![MongoDB](https://img.shields.io/badge/-MongoDB-333333?style=flat&logo=mongodb)
-- ⚙️ &nbsp;
-  ![Git](https://img.shields.io/badge/-Git-333333?style=flat&logo=git)
-  ![GitHub](https://img.shields.io/badge/-GitHub-333333?style=flat&logo=github)
-  ![Markdown](https://img.shields.io/badge/-Markdown-333333?style=flat&logo=markdown)
-- 🔧 &nbsp;
-  ![Visual Studio Code](https://img.shields.io/badge/-Visual%20Studio%20Code-333333?style=flat&logo=visual-studio-code&logoColor=007ACC)
-  ![Eclipse](https://img.shields.io/badge/-Eclipse-333333?style=flat&logo=eclipse-ide&logoColor=2C2255)
+## Sobre mim
 
-### ⚙️ Dados de Atividade no GitHub
+Olá! Sou Guilherme, estudante do curso Técnico em Informática integrado ao Ensino Médio no **IFNMG – Campus Araçuaí**.
 
-<table>
-  <tr>
-    <td>
-      <img
-        align="left"
-        src="https://github-readme-stats.vercel.app/api?username=guilhermesousa07&theme=dark&hide_border=false&include_all_commits=true"
-        alt="Github Stats"
-      />
-    </td>
-    <td>
-      <img
-        align="left"
-        src="https://github-readme-stats.vercel.app/api/top-langs/?username=guilhermesousa07&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact"
-        alt="Github Stats"
-      />
-    </td>
-    <td>
-      <br />
-      <img
-        align="left"
-        src="https://github-readme-streak-stats.herokuapp.com/?user=guilhermesousa07&theme=dark&hide_border=false"
-        alt="Github Stats"
-      />
-    </td>
-  </tr>
-</table>
+Tenho interesse em desenvolvimento web, infraestrutura de TI e criação de sistemas. Gosto de transformar ideias em projetos, explorar novas tecnologias e aprender na prática.
 
-### 🏆 Galeria de Troféus do GitHub
+- 📍 Araçuaí, Minas Gerais, Brasil
+- 🎓 Técnico em Informática — conclusão em dezembro de 2027
+- 💻 Desenvolvimento de sites e sistemas
+- 🖥️ Montagem e manutenção de computadores
+- 📷 Fotografia e produção audiovisual
+- 🚀 Em busca de oportunidades como Jovem Aprendiz em TI
 
-<p align="center">
-  <a
-    href="https://github.com/guilhermesousa07/github-profile-trophy"
-    title="repositório de troféus"
-  >
-    <img
-      width="800"
-      src="https://github-profile-trophy.vercel.app/?username=guilhermesousa07&column=8&theme=darkhub&no-frame=true&no-bg=true"
-    />
-  </a>
-</p>
+---
 
-![snake gif](https://raw.githubusercontent.com/guilhermesousa07/guilhermesousa07/output/dist/github-contribution-grid-snake.svg)
+## Tecnologias e ferramentas
 
+### Desenvolvimento
 
+![HTML5](https://img.shields.io/badge/HTML5-181717?style=for-the-badge&logo=html5&logoColor=E34F26)
+![CSS3](https://img.shields.io/badge/CSS3-181717?style=for-the-badge&logo=css3&logoColor=1572B6)
+![JavaScript](https://img.shields.io/badge/JavaScript-181717?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![Node.js](https://img.shields.io/badge/Node.js-181717?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E)
+![C++](https://img.shields.io/badge/C%2B%2B-181717?style=for-the-badge&logo=cplusplus&logoColor=00599C)
+![Python](https://img.shields.io/badge/Python-181717?style=for-the-badge&logo=python&logoColor=3776AB)
+![Java](https://img.shields.io/badge/Java-181717?style=for-the-badge&logo=openjdk&logoColor=white)
 
+### Bancos de dados
 
+![MySQL](https://img.shields.io/badge/MySQL-181717?style=for-the-badge&logo=mysql&logoColor=4479A1)
+![MongoDB](https://img.shields.io/badge/MongoDB-181717?style=for-the-badge&logo=mongodb&logoColor=47A248)
 
+### Ambiente de desenvolvimento
 
+![Git](https://img.shields.io/badge/Git-181717?style=for-the-badge&logo=git&logoColor=F05032)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-181717?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC)
+![Eclipse](https://img.shields.io/badge/Eclipse-181717?style=for-the-badge&logo=eclipseide&logoColor=white)
+![Markdown](https://img.shields.io/badge/Markdown-181717?style=for-the-badge&logo=markdown&logoColor=white)
+
+---
+
+## Áreas de interesse
+
+- Desenvolvimento Full Stack
+- Desenvolvimento de sistemas
+- Hardware e manutenção de computadores
+- Redes de computadores
+- Bancos de dados
+- Automação e robótica
+- Impressão 3D e cultura Maker
+
+---
+
+## Projetos em destaque
+
+### Help Desk TI
+Sistema de suporte técnico com gerenciamento de chamados, desenvolvido com Node.js, React, Prisma e MySQL.
+
+### NexusCord
+Projeto de plataforma de comunicação inspirado no Discord, com desenvolvimento web e integração com banco de dados.
+
+### Projetos Maker
+Experimentos envolvendo hardware, manutenção de computadores, impressão 3D e fabricação digital.
+
+---
+
+## Estatísticas do GitHub
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=guilhermesousa07&show_icons=true&theme=github_dark&hide_border=true&locale=pt-br" alt="Estatísticas do GitHub"/>
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=guilhermesousa07&layout=compact&theme=github_dark&hide_border=true&locale=pt-br" alt="Linguagens mais utilizadas"/>
+
+</div>
+
+<div align="center">
+
+<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=guilhermesousa07&theme=github-dark-blue&hide_border=true&locale=pt_BR" alt="Sequência de contribuições"/>
+
+</div>
+
+---
+
+## Conquistas
+
+<div align="center">
+
+<img width="100%" src="https://github-profile-trophy.vercel.app/?username=guilhermesousa07&theme=onestar&no-frame=true&no-bg=true&column=7" alt="Troféus do GitHub"/>
+
+</div>
+
+---
+
+## Atividade de contribuições
+
+<div align="center">
+
+<img width="100%" src="https://raw.githubusercontent.com/guilhermesousa07/guilhermesousa07/output/dist/github-contribution-grid-snake-dark.svg" alt="Animação de contribuições"/>
+
+</div>
+
+---
+
+<div align="center">
+
+**Sempre aprendendo, desenvolvendo e evoluindo.**
+
+Obrigado por visitar meu perfil! ❤️
+
+</div>

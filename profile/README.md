@@ -134,26 +134,6 @@ Experimentos envolvendo hardware, manutenção de computadores, impressão 3D e 
 
 ---
 
-## 🏆 Conquistas
-
-<div align="center">
-
-<img width="100%" src="https://github-profile-trophy.vercel.app/?username=guilhermesousa07&theme=onestar&no-frame=true&no-bg=true&column=7" alt="Troféus do GitHub"/>
-
-</div>
-
----
-
-## 🐍 Atividade de contribuições
-
-<div align="center">
-
-<img width="100%" src="https://raw.githubusercontent.com/guilhermesousa07/guilhermesousa07/output/dist/github-contribution-grid-snake-dark.svg" alt="Animação de contribuições"/>
-
-</div>
-
----
-
 <div align="center">
 
 **Sempre aprendendo, desenvolvendo e evoluindo.**

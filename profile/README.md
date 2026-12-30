@@ -1,16 +1,15 @@
-
 <div align="center">
 
-# Guilherme Sousa
+<img width="100%" src="./assets/header.svg" alt="Guilherme Sousa - Estudante de Informática e Desenvolvedor Web em formação"/>
 
-**Estudante de Informática | Desenvolvedor Web em formação**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00D4FF&center=true&vCenter=true&width=600&lines=Desenvolvimento+Web;Hardware+e+manuten%C3%A7%C3%A3o;Fotografia+e+audiovisual;Sempre+aprendendo+%F0%9F%9A%80" alt="Desenvolvimento web, hardware e fotografia"/>
 
 [![Gmail](https://img.shields.io/badge/Contato-Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:guilhermephotograf@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-guilhermesousa07-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/guilhermesousa07)
 
 </div>
 
----
+<img width="100%" src="./assets/linha.svg" alt=""/>
 
 ## 👨🏻‍💻 Sobre mim
 
@@ -25,7 +24,7 @@ Tenho interesse em desenvolvimento web, infraestrutura de TI e criação de sist
 - 📷 Fotografia e produção audiovisual.
 - 🚀 Em busca de oportunidades como Jovem Aprendiz em TI.
 
----
+<img width="100%" src="./assets/linha.svg" alt=""/>
 
 ## 🎓 Formação acadêmica
 
@@ -36,7 +35,7 @@ Tenho interesse em desenvolvimento web, infraestrutura de TI e criação de sist
 - 2025 – 2027 (cursando).
 - Previsão de conclusão: dezembro de 2027.
 
----
+<img width="100%" src="./assets/linha.svg" alt=""/>
 
 ## 🛠️ Tecnologias e ferramentas
 
@@ -63,7 +62,7 @@ Tenho interesse em desenvolvimento web, infraestrutura de TI e criação de sist
 ![Eclipse](https://img.shields.io/badge/Eclipse-181717?style=for-the-badge&logo=eclipseide&logoColor=white)
 ![Markdown](https://img.shields.io/badge/Markdown-181717?style=for-the-badge&logo=markdown&logoColor=white)
 
----
+<img width="100%" src="./assets/linha.svg" alt=""/>
 
 ## 🔍 Áreas de interesse
 
@@ -76,7 +75,7 @@ Tenho interesse em desenvolvimento web, infraestrutura de TI e criação de sist
 - Impressão 3D e cultura Maker
 - Infraestrutura e suporte de TI
 
----
+<img width="100%" src="./assets/linha.svg" alt=""/>
 
 ## 🚀 Projetos em destaque
 
@@ -92,7 +91,7 @@ Projeto de plataforma de comunicação inspirado no Discord, com desenvolvimento
 
 Experimentos envolvendo hardware, manutenção de computadores, impressão 3D e fabricação digital.
 
----
+<img width="100%" src="./assets/linha.svg" alt=""/>
 
 ## 📚 Cursos complementares
 
@@ -106,7 +105,7 @@ Experimentos envolvendo hardware, manutenção de computadores, impressão 3D e 
 
 **Total: 100 horas de capacitação.**
 
----
+<img width="100%" src="./assets/linha.svg" alt=""/>
 
 ## 🌎 Idiomas
 
@@ -114,7 +113,7 @@ Experimentos envolvendo hardware, manutenção de computadores, impressão 3D e 
 - 🇺🇸 Inglês — Básico
 - 🇪🇸 Espanhol — Básico
 
----
+<img width="100%" src="./assets/linha.svg" alt=""/>
 
 ## 📊 Estatísticas do GitHub
 
@@ -128,16 +127,16 @@ Experimentos envolvendo hardware, manutenção de computadores, impressão 3D e 
 
 <div align="center">
 
-<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=guilhermesousa07&theme=github-dark-blue&hide_border=true&locale=pt_BR" alt="Sequência de contribuições"/>
+<img width="90%" src="https://streak-stats.demolab.com/?user=guilhermesousa07&theme=github-dark-blue&hide_border=true&locale=pt_BR" alt="Sequência de contribuições"/>
 
 </div>
-
----
 
 <div align="center">
 
 **Sempre aprendendo, desenvolvendo e evoluindo.**
 
 Obrigado por visitar meu perfil! ❤️
+
+<img width="100%" src="./assets/footer.svg" alt=""/>
 
 </div>

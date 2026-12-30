@@ -24,7 +24,7 @@ Tenho interesse em desenvolvimento web, infraestrutura de TI e criação de sist
 - 📷 Fotografia e produção audiovisual.
 - 🚀 Em busca de oportunidades como Jovem Aprendiz em TI.
 
-<img width="100%" src="./assets/linha.svg" alt=""/>
+<img width="100%" src="assets/linha.svg" alt=""/>
 
 ## 🎓 Formação acadêmica
 
@@ -35,7 +35,7 @@ Tenho interesse em desenvolvimento web, infraestrutura de TI e criação de sist
 - 2025 – 2027 (cursando).
 - Previsão de conclusão: dezembro de 2027.
 
-<img width="100%" src="./assets/linha.svg" alt=""/>
+<img width="100%" src="assets/linha.svg" alt=""/>
 
 ## 🛠️ Tecnologias e ferramentas
 
@@ -62,7 +62,7 @@ Tenho interesse em desenvolvimento web, infraestrutura de TI e criação de sist
 ![Eclipse](https://img.shields.io/badge/Eclipse-181717?style=for-the-badge&logo=eclipseide&logoColor=white)
 ![Markdown](https://img.shields.io/badge/Markdown-181717?style=for-the-badge&logo=markdown&logoColor=white)
 
-<img width="100%" src="./assets/linha.svg" alt=""/>
+<img width="100%" src="assets/linha.svg" alt=""/>
 
 ## 🔍 Áreas de interesse
 
@@ -75,7 +75,7 @@ Tenho interesse em desenvolvimento web, infraestrutura de TI e criação de sist
 - Impressão 3D e cultura Maker
 - Infraestrutura e suporte de TI
 
-<img width="100%" src="./assets/linha.svg" alt=""/>
+<img width="100%" src="assets/linha.svg" alt=""/>
 
 ## 🚀 Projetos em destaque
 
@@ -91,7 +91,7 @@ Projeto de plataforma de comunicação inspirado no Discord, com desenvolvimento
 
 Experimentos envolvendo hardware, manutenção de computadores, impressão 3D e fabricação digital.
 
-<img width="100%" src="./assets/linha.svg" alt=""/>
+<img width="100%" src="assets/linha.svg" alt=""/>
 
 ## 📚 Cursos complementares
 
@@ -105,7 +105,7 @@ Experimentos envolvendo hardware, manutenção de computadores, impressão 3D e 
 
 **Total: 100 horas de capacitação.**
 
-<img width="100%" src="./assets/linha.svg" alt=""/>
+<img width="100%" src="assets/linha.svg" alt=""/>
 
 ## 🌎 Idiomas
 
@@ -113,7 +113,7 @@ Experimentos envolvendo hardware, manutenção de computadores, impressão 3D e 
 - 🇺🇸 Inglês — Básico
 - 🇪🇸 Espanhol — Básico
 
-<img width="100%" src="./assets/linha.svg" alt=""/>
+<img width="100%" src="assets/linha.svg" alt=""/>
 
 ## 📊 Estatísticas do GitHub
 
@@ -137,6 +137,6 @@ Experimentos envolvendo hardware, manutenção de computadores, impressão 3D e 
 
 Obrigado por visitar meu perfil! ❤️
 
-<img width="100%" src="./assets/footer.svg" alt=""/>
+<img width="100%" src="assets/footer.svg" alt=""/>
 
 </div>

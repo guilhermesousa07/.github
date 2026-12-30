@@ -9,7 +9,7 @@
 
 </div>
 
-<img width="100%" src="./assets/linha.svg" alt=""/>
+<img width="100%" src="assets/linha.svg" alt=""/>
 
 ## 👨🏻‍💻 Sobre mim
 
